@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Para Letícia ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Georgia, serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3,#ffc3a0);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    overflow-x:hidden;
+}
+
+.container{
+    width:90%;
+    max-width:900px;
+    background:rgba(255,255,255,0.18);
+    backdrop-filter:blur(10px);
+    padding:40px;
+    border-radius:25px;
+    box-shadow:0 0 30px rgba(0,0,0,0.3);
+    margin:40px 0;
+}
+
+h1{
+    text-align:center;
+    font-size:45px;
+    margin-bottom:30px;
+}
+
+p{
+    font-size:20px;
+    line-height:1.8;
+    text-align:justify;
+}
+
+.assinatura{
+    margin-top:30px;
+    text-align:center;
+    font-size:25px;
+}
+
+.heart{
+    position:fixed;
+    bottom:-20px;
+    animation:subir 6s linear infinite;
+    font-size:30px;
+}
+
+@keyframes subir{
+    0%{
+        transform:translateY(0);
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-110vh);
+        opacity:0;
+    }
+}
+
+button{
+    display:block;
+    margin:30px auto 0;
+    padding:15px 35px;
+    border:none;
+    border-radius:30px;
+    background:#ff3366;
+    color:white;
+    font-size:18px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Para Letícia ❤️</h1>
+
+<p>
+Letícia,
+
+Eu criei esse pequeno espaço para tentar colocar em palavras um pouco do que eu sinto por você.
+
+Às vezes é difícil explicar o tamanho do carinho que eu tenho, mas quero que você saiba que você é uma pessoa muito especial para mim.
+
+Desde que você apareceu na minha vida, momentos simples ficaram mais importantes. Uma conversa, uma risada ou um momento juntos passaram a ter um significado diferente.
+
+Eu gosto muito do seu jeito, da sua personalidade e de cada detalhe que faz você ser essa pessoa única.
+
+Quero que você saiba que eu admiro você e que desejo sempre ver você feliz. Quero estar presente, apoiar você, cuidar de você e construir muitas lembranças ao seu lado.
+
+Obrigado por fazer parte da minha vida e por me permitir sentir algo tão bonito.
+
+Nunca esqueça que existe alguém que pensa em você, que torce por você e que tem um carinho enorme por você.
+
+Você é muito especial para mim. ❤️
